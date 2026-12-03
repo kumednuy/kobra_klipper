@@ -34,7 +34,7 @@ Tested on hardware with `tools/hw_test.sh` (G28 with redraw attempts, `PROBE_ACC
 On the Klipper host:
 
 ```sh
-git clone <this repo> ~/kobra-lcd
+git clone https://github.com/kumednuy/kobra_klipper.git ~/kobra-lcd
 cd ~/kobra-lcd
 
 # 1. Firmware patch (adds hardware SPI2 for HC32F460 and tftlcd_* commands)
